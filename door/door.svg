@@ -5,12 +5,16 @@
 </defs>
 <rect width="1440" height="1100" fill="#fff"/>
 <text x="720" y="40" text-anchor="middle" font-size="26" font-weight="bold">ЭСКИЗ: стальная входная дверь «полуторная»</text>
-<text x="720" y="68" text-anchor="middle" font-size="16" fill="#444">1265 × 2050 мм · активная створка 900 мм (петли слева, открывание НАРУЖУ) · глухая створка 365 мм</text>
+<text x="720" y="68" text-anchor="middle" font-size="16" fill="#444">проём 1265 × 2050 мм · активная створка 900 мм (петли слева, открывание НАРУЖУ) · глухая створка 365 мм</text>
 
 <!-- FRONT VIEW  scale 0.4 : x0=150,y0=110 W=506 H=820 -->
-<text x="403" y="100" text-anchor="middle" font-size="18" font-weight="bold">ВИД СПЕРЕДИ (снаружи)</text>
+<text x="403" y="84" text-anchor="middle" font-size="18" font-weight="bold">ВИД СПЕРЕДИ (снаружи)</text>
 <!-- frame -->
-<rect x="150" y="110" width="506" height="820" fill="#e8ecef" stroke="#000" stroke-width="3"/>
+<rect x="128" y="92" width="22" height="838" fill="url(#h)" stroke="#000" stroke-width="1.5"/>
+<rect x="656" y="92" width="22" height="838" fill="url(#h)" stroke="#000" stroke-width="1.5"/>
+<rect x="128" y="92" width="550" height="18" fill="url(#h)" stroke="#000" stroke-width="1.5"/>
+<rect x="150" y="110" width="506" height="820" fill="#fff" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<rect x="155" y="115" width="496" height="815" fill="#e8ecef" stroke="#000" stroke-width="3"/>
 <rect x="164" y="124" width="478" height="806" fill="#fff" stroke="#000" stroke-width="1.5"/>
 <!-- active leaf -->
 <rect x="168" y="128" width="342" height="798" fill="#dfe5ea" stroke="#000" stroke-width="2.5"/>
@@ -58,16 +62,16 @@
  <line x1="512" y1="1034" x2="654" y2="1034" marker-start="url(#a)" marker-end="url(#a)"/>
  <line x1="656" y1="110" x2="740" y2="110" stroke-dasharray="3 3" opacity="0"/>
 </g>
-<rect x="355" y="987" width="90" height="22" fill="#fff"/><text x="403" y="1004" text-anchor="middle" font-size="18" font-weight="bold" fill="#c00">1265</text>
-<rect x="305" y="1022" width="60" height="22" fill="#fff"/><text x="330" y="1039" text-anchor="middle" font-size="17" font-weight="bold" fill="#c00">900</text>
-<rect x="560" y="1022" width="46" height="22" fill="#fff"/><text x="583" y="1039" text-anchor="middle" font-size="17" font-weight="bold" fill="#c00">365</text>
+<rect x="330" y="987" width="146" height="22" fill="#fff"/><text x="403" y="1004" text-anchor="middle" font-size="18" font-weight="bold" fill="#c00">1265 (проём)</text>
+<rect x="255" y="1022" width="150" height="22" fill="#fff"/><text x="330" y="1039" text-anchor="middle" font-size="17" font-weight="bold" fill="#c00">900 в свету</text>
+<rect x="520" y="1022" width="126" height="22" fill="#fff"/><text x="583" y="1039" text-anchor="middle" font-size="16" font-weight="bold" fill="#c00">365 в свету</text>
 <!-- height dim -->
 <g stroke="#c00" stroke-width="1.5">
  <line x1="150" y1="110" x2="60" y2="110" stroke-dasharray="3 3"/><line x1="150" y1="930" x2="60" y2="930" stroke-dasharray="3 3"/>
  <line x1="80" y1="112" x2="80" y2="928" marker-start="url(#a)" marker-end="url(#a)"/>
 </g>
-<rect x="64" y="500" width="32" height="80" fill="#fff"/>
-<text x="0" y="0" transform="translate(88,540) rotate(-90)" text-anchor="middle" font-size="18" font-weight="bold" fill="#c00">2050</text>
+<rect x="64" y="470" width="32" height="140" fill="#fff"/>
+<text x="0" y="0" transform="translate(88,540) rotate(-90)" text-anchor="middle" font-size="18" font-weight="bold" fill="#c00">2050 (проём)</text>
 
 <!-- PLAN VIEW -->
 <text x="1100" y="100" text-anchor="middle" font-size="18" font-weight="bold">ВИД СВЕРХУ (схема открывания)</text>
@@ -100,7 +104,7 @@
 <rect x="800" y="550" width="560" height="500" fill="#f6f8fa" stroke="#999"/>
 <text x="820" y="580" font-size="17" font-weight="bold">ПАРАМЕТРЫ ДЛЯ ЗАКАЗА</text>
 <g font-size="14">
-<text x="820" y="612">• Общий размер: 1265 мм (ширина) × 2050 мм (высота)</text>
+<text x="820" y="612">• Проём в стене: 1265 × 2050 мм (готовую дверь вставляют в проём)</text>
 <text x="820" y="640">• Тип: полуторная (одна активная + одна глухая створка)</text>
 <text x="820" y="668">• Активная створка: 900 мм, петли слева, открывание НАРУЖУ</text>
 <text x="820" y="696">• Глухая створка: 365 мм, фиксируется шпингалетами</text>
@@ -109,11 +113,11 @@
 <text x="820" y="780">  высота ручки ~1000 мм от пола</text>
 <text x="820" y="808">• Глазок: ~1500 мм от пола, по центру активной створки</text>
 <text x="820" y="836">• Петли: 3 шт., с противосъёмными штырями (наружные петли)</text>
-<text x="820" y="864">• Порог: низкий (уточнить у мастера)</text>
+<text x="820" y="864">• Металл: 1,5 или 2 мм (стандарт); порог низкий</text>
 <text x="820" y="900" font-weight="bold" fill="#c00">Уточнить перед заказом:</text>
-<text x="820" y="926">1) 1265×2050 — размер двери в сборе или проёма?</text>
-<text x="820" y="952">2) Подтвердить: петли слева при взгляде снаружи</text>
-<text x="820" y="978">3) Толщина металла, утепление, цвет, замки, отделка</text>
-<text x="820" y="1004">4) Размер 900/365 — по габариту или по свету створки</text>
+<text x="820" y="926">1) 900 + 365 = 1265, но коробка и стойка тоже занимают</text>
+<text x="820" y="952">   ширину: в проёме 1265 створки выйдут уже — мастер посчитает</text>
+<text x="820" y="978">2) Подтвердить: петли слева при взгляде снаружи</text>
+<text x="820" y="1004">3) Утепление, цвет, замки, отделка</text>
 </g>
 </svg>
