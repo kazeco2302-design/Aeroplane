@@ -43,7 +43,7 @@
 <text x="118" y="962" font-size="12" fill="#555">пол</text>
 <!-- labels -->
 <text x="339" y="212" text-anchor="middle" font-size="15" font-weight="bold">АКТИВНАЯ СТВОРКА</text>
-<text x="339" y="232" text-anchor="middle" font-size="13">(открывается наружу)</text>
+<text x="339" y="232" text-anchor="middle" font-size="13">(открывается на себя)</text>
 <text x="574" y="212" text-anchor="middle" font-size="12" font-weight="bold">ГЛУХАЯ</text>
 <text x="574" y="228" text-anchor="middle" font-size="12">створка</text>
 <text x="574" y="244" text-anchor="middle" font-size="11">(на шпингалетах)</text>
@@ -76,28 +76,26 @@
 <!-- PLAN VIEW -->
 <text x="1100" y="100" text-anchor="middle" font-size="18" font-weight="bold">ВИД СВЕРХУ (схема открывания)</text>
 <g transform="translate(810,0)">
- <rect x="-40" y="400" width="130" height="36" fill="url(#h)" stroke="#000" stroke-width="2"/>
- <rect x="470" y="400" width="130" height="36" fill="url(#h)" stroke="#000" stroke-width="2"/>
- <!-- closed leaves -->
- <rect x="90" y="412" width="270" height="10" fill="#cfd6dc" stroke="#000" stroke-width="2"/>
- <rect x="360" y="412" width="110" height="10" fill="#cfd6dc" stroke="#000" stroke-width="2"/>
- <!-- open leaf 90deg -->
- <rect x="85" y="142" width="10" height="270" fill="#fbe9e9" stroke="#c00" stroke-width="2" stroke-dasharray="6 4"/>
- <path d="M360,417 A270,270 0 0 0 90,147" fill="none" stroke="#c00" stroke-width="2" stroke-dasharray="6 4"/>
- <circle cx="90" cy="417" r="5" fill="#000"/>
- <text x="100" y="300" font-size="13" fill="#c00">открытое положение 90°</text>
- <text x="135" y="395" font-size="13">петли</text>
- <text x="190" y="445" text-anchor="middle" font-size="12">активная 900</text>
- <text x="415" y="445" text-anchor="middle" font-size="12">глухая 365</text>
- <text x="-40" y="470" font-size="13" fill="#444">стена</text>
- <text x="280" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#444" opacity="0"></text>
- <text x="280" y="125" text-anchor="middle" font-size="15" font-weight="bold" fill="#444">СНАРУЖИ (улица / подъезд)</text>
- <text x="280" y="530" text-anchor="middle" font-size="15" font-weight="bold" fill="#444">ВНУТРИ (помещение)</text>
- <text x="470" y="470" font-size="13" fill="#444">стена</text>
+ <text x="280" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#444">ВНУТРИ (помещение)</text>
+ <rect x="-40" y="198" width="130" height="36" fill="url(#h)" stroke="#000" stroke-width="2"/>
+ <rect x="470" y="198" width="130" height="36" fill="url(#h)" stroke="#000" stroke-width="2"/>
+ <rect x="90" y="210" width="270" height="10" fill="#cfd6dc" stroke="#000" stroke-width="2"/>
+ <rect x="360" y="210" width="110" height="10" fill="#cfd6dc" stroke="#000" stroke-width="2"/>
+ <rect x="85" y="220" width="10" height="270" fill="#fbe9e9" stroke="#c00" stroke-width="2" stroke-dasharray="6 4"/>
+ <path d="M360,215 A270,270 0 0 1 90,485" fill="none" stroke="#c00" stroke-width="2" stroke-dasharray="6 4"/>
+ <circle cx="90" cy="215" r="5" fill="#000"/>
+ <text x="105" y="360" font-size="13" fill="#c00">открывается на себя (90°)</text>
+ <text x="110" y="196" font-size="13">петли</text>
+ <text x="225" y="244" text-anchor="middle" font-size="12">активная 900</text>
+ <text x="415" y="244" text-anchor="middle" font-size="12">глухая 365</text>
+ <text x="-40" y="252" font-size="13" fill="#444">стена</text>
+ <text x="470" y="252" font-size="13" fill="#444">стена</text>
  <g stroke="#c00" stroke-width="1.5" fill="#c00">
-  <line x1="90" y1="500" x2="470" y2="500" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="90" y1="168" x2="470" y2="168" marker-start="url(#a)" marker-end="url(#a)"/>
  </g>
- <text x="280" y="494" text-anchor="middle" font-size="16" font-weight="bold" fill="#c00">1265</text>
+ <text x="280" y="160" text-anchor="middle" font-size="16" font-weight="bold" fill="#c00">1265 (проём)</text>
+ <text x="280" y="518" text-anchor="middle" font-size="15" font-weight="bold" fill="#444">СНАРУЖИ (улица / подъезд) — вы стоите здесь</text>
+ <text x="280" y="538" text-anchor="middle" font-size="12" fill="#444">смотрите на дверь, левая створка открывается к вам</text>
 </g>
 
 <!-- SPEC -->
